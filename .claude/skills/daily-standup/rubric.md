@@ -24,6 +24,7 @@ For voice, length and tone, the ground truth is the entries listed in `examples.
 - Rank by substance: cross-team outcomes and decisions above reminders and procedural notes.
 - WIP or newly opened PR: status only ("opened for review", "worked on it"); no mechanics, no CI noise, unless the work itself was hard or interesting.
 - A doc still being written: "started drafting ... (still a work in progress)", not "drafted" (2026-09-28).
+- Security incidents: no vulnerability details (what leaks, how, mitigations, remaining gaps, notice contents) and no channel name that reveals them; they stay in the incident channel. Say what was done or planned in general terms, and head the P0 with the generic tracking issue (2026-11-30).
 - Translate working-doc shorthand (codenames like "G1", "the MAIN-problem") into the real substance.
 - Name the support tier on a support-case bullet ("Investigated an L2 support case on ...").
 - Leave out by default (list under "Left out" in the review): personal/local tooling with no team outcome, one-word replies, social DMs, threads on Nico's own open PRs already covered by git, tentative staffing or backup-DRI proposals (also don't name a 1:1 topic that would reveal them), meetings Nico only watched.
