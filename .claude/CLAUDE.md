@@ -9,6 +9,7 @@
 - When something is worth remembering, save it in the repo (docs, skills, CLAUDE.md) if it's repo-specific, otherwise in a personal skill or ~/.claude/CLAUDE.md, not in auto-memory.
 - Write commit messages, code comments, issues, PRs, and GitHub and Slack comments in plain English: short sentences, everyday words, Camunda's terms and the codebase's names for things. Lead each paragraph with its point. Check every draft against this before posting.
 - Ask me one question at a time, the one whose answer changes the most first. Write it in plain English, with the context and options I need to decide without looking things up.
+- Don't use tables in your output unless I ask for one. Use short paragraphs or lists instead.
 - Before writing an inline comment, name its reader and what they'd do differently. If you can't, or a test would catch the same regression, don't write it. Restructure the code if that removes the need, and put reasoning that belongs in the commit message there.
 - Before posting to Slack or GitHub, show me the exact text and wait for an explicit "post it". A general "take action" is not approval. Show the text again after any edit.
 - Never read, print, generate, or pipe private keys, tokens, `.env`/credentials files, or any secret value — anything in tool output is exposed. Hand the user a command to run themselves. Public halves and secret *names* are fine.
