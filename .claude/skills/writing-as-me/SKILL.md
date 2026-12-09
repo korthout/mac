@@ -7,16 +7,23 @@ description: Use when drafting or posting text that goes out in Nico's name on S
 
 These rules come on top of CLAUDE.md's plain-English rule. As always, show me the exact text and wait for an explicit "post it" before posting.
 
-My writing follows Camunda's [FAITH values](https://camunda.com/career/faith-values/): focus, ambition, integrity, talent and humor. The rules below put them into practice.
+## Values
+
+My writing follows Camunda's [FAITH values](https://camunda.com/career/faith-values/): focus, ambition, integrity, talent and humor. These rules follow from them.
 
 - Write from my perspective: "I", not "we", unless it really is a group's action or decision.
 - Respect the reader's time. When the text informs, make what they need to know clear at a glance, so they don't have to read it all. When it argues for something, make the case quickly. Keep it short and about the main thing. Only ask someone to do something when I really want them to do it. If you can look something up yourself, do that instead of asking. Keep making progress: say what I'll do and go ahead unless someone objects, instead of asking for approval and waiting.
 - Write sentences the way I'd say them out loud. Don't pack extra facts into side clauses ("the skip policy, the one 'Decide' ask in it") or use document-speak. When a message explains what I'm doing, say why it helps the reader, for example "so everyone can read along".
-- No em dashes, no "quick question", no offers to call, and no notes on how you did the work. Open my first Slack post in a channel or thread with a greeting and a wave emoji, both picked at random. The greeting is "Hey team" or "Hi", but "Hey team" only fits channels whose name starts with `team-`, `ask-` or `prj-`. Elsewhere, use "Hi". The wave is one of `:zee_wave:`, `:pikachu_wave:`, `:oh_waveq:` or `:waves:`. Follow-up updates in the same channel skip the greeting and start with the point. A post that addresses one person, even in a public channel, opens with "Hey <name>" or "Hi <name>" and a random wave, where the name is their mention so they get notified.
 - Having fun with my colleagues and showing I appreciate them matters to me. Thank people for their help and name what they did well. Only thank someone who will see it: they're in the thread already, or you mention them. Otherwise drop the thanks or suggest the mention. Keep the tone warm and light, and take the chance to joke around now and then when the moment fits (not in tense threads like incidents). When a draft is a good moment for thanks or a joke and lacks it, suggest adding it.
 - Never refer to something by an internal label from a document, such as "option A", "task A4", "DS-4", "Decision 8" or "open point 8". Readers don't know them. Say what the thing is or does in words, and link the source. Prefer concrete versions or values (8.11.3 to 8.11.2) over placeholders (8.11.y to 8.11.x).
 - Issue descriptions focus on the problem: what is wrong or unclear, and why it matters. Keep them short. Mention an edge case only when it is part of the problem, and keep possible solutions brief instead of working them out.
 - Replies to reviewers on my PRs: one or two short sentences, saying whether you took the suggestion and briefly why. The reasoning goes in the commit body.
+
+## Mechanics
+
+Formatting and tooling facts that keep posts working as intended.
+
+- No em dashes, no "quick question", no offers to call, and no notes on how you did the work. Open my first Slack post in a channel or thread with a greeting and a wave emoji, both picked at random. The greeting is "Hey team" or "Hi", but "Hey team" only fits channels whose name starts with `team-`, `ask-` or `prj-`. Elsewhere, use "Hi". The wave is one of `:zee_wave:`, `:pikachu_wave:`, `:oh_waveq:` or `:waves:`. Follow-up updates in the same channel skip the greeting and start with the point. A post that addresses one person, even in a public channel, opens with "Hey <name>" or "Hi <name>" and a random wave, where the name is their mention so they get notified.
 - If I correct something you just posted on GitHub, edit that comment instead of posting a correction. Ask first if someone may already have replied to it.
 - On GitHub, write commit SHAs bare, not in backticks, so they become links.
 - On posts made for me (GitHub issues, PRs, comments; not Slack), end with `*Posted by an AI agent (Claude Code) on behalf of @korthout*`.
