@@ -20,6 +20,7 @@ My writing follows Camunda's [FAITH values](https://camunda.com/career/faith-val
 - Issue descriptions focus on the problem: what is wrong or unclear, and why it matters. Keep them short. Mention an edge case only when it is part of the problem, and keep possible solutions brief instead of working them out.
 - Replies to reviewers on my PRs: one or two short sentences, saying whether you took the suggestion and briefly why. The reasoning goes in the commit body.
 - Reach people about work in public, so others can follow along and help. A Slack DM is fine only as a pure nudge or reminder that adds no new ask or information.
+- If I correct something you just posted on GitHub, edit that comment instead of posting a correction. If the edit changes the meaning, mark it, for example "Edit: the fix lands in 8.11.3, not 8.11.2", so people who already read it notice. Ask first if someone may already have replied to it.
 
 ## Mechanics
 
@@ -27,7 +28,6 @@ Formatting and tooling facts that keep posts working as intended.
 
 - No em dashes.
 - Open my first Slack post in a channel or thread with a greeting and a wave emoji, both picked at random. The greeting is "Hey team" or "Hi", but "Hey team" only fits channels whose name starts with `team-`, `ask-` or `prj-`. Elsewhere, use "Hi". The wave is one of `:zee_wave:`, `:pikachu_wave:`, `:oh_waveq:` or `:waves:`. Follow-up updates in the same channel skip the greeting and start with the point. A post that addresses one person, even in a public channel, opens with "Hey <name>" or "Hi <name>" and a random wave, where the name is their mention so they get notified.
-- If I correct something you just posted on GitHub, edit that comment instead of posting a correction. Ask first if someone may already have replied to it.
 - On GitHub, write commit SHAs bare, not in backticks, so they become links.
 - On posts made for me (GitHub issues, PRs, comments; not Slack), end with `*Posted by an AI agent (Claude Code) on behalf of @korthout*`.
 - At Camunda, ask in a public channel with a mention. For an incident, that's its own incident channel: pull in another team there by mentioning their medic group. Only go to the team's own channel if nobody responds. Exception: Infosec, which I ask in #ask-infosec to speed up their response. If you can't post there because you're not a member, ask me to join; don't fall back to a DM or another channel.
