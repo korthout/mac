@@ -31,7 +31,8 @@ Skip repos with no hits. Pass the repos with hits, and any PR numbers or SHAs, t
 1. Search with `gh api --paginate -X GET search/issues -f q=...` (curl with an inline token gets blocked by auto mode). Run both `commenter:korthout` and `reviewed-by:korthout` with `org:camunda` (not one repo: `camunda-docs` approvals were missed on 2026-09-23) and `updated:>=<window-start>`. Never use a closed `updated:<a>..<b>` range: a later touch moves `updated_at` past the window and drops an in-window review (2026-08-06).
 2. For each hit, keep only reviews (`/pulls/<n>/reviews`, `submitted_at`) and comments (`/issues/<n>/comments`, `created_at`) dated inside the window.
 3. Also call `mcp__claude_ai_Glean__user_activity` for the window. Approvals are often missing from `/search/issues`.
-4. Resolve authorship of any commit or PR that might be someone else's work, such as a squash-merge Nico only merged. Use `git branch --contains` and the PR's `user.login`.
+4. After an ISO-week rollover, list open issues assigned to korthout across `org:camunda` (`assignee:korthout is:open`): they feed the P-task proposal (2026-12-14).
+5. Resolve authorship of any commit or PR that might be someone else's work, such as a squash-merge Nico only merged. Use `git branch --contains` and the PR's `user.login`.
 
 ## Slack (one subagent)
 
