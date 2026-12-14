@@ -63,3 +63,23 @@ _Avoid_: timed out, deadline exceeded (only names the gRPC status, not who cance
 - "deadline" was used both for a duration and for a point in time, and for both the client's and the gateway's copy. Resolved: a deadline is always a point in time; the duration the client sends is the `grpc-timeout`; the **Client deadline** and **Gateway deadline** are separate terms.
 - "long poll" was used both for the request and for its length. Resolved: a **Long poll** is the request; its length is the **requestTimeout**.
 - "timed out" was used for both endings. Resolved: **Empty response** vs **Cancelled call**.
+
+## zeebe/zb-db
+
+How Zeebe stores engine state in RocksDB, and what must hold for the files across versions.
+
+### Language
+
+**Rollback**:
+Running an older minor on the state that a newer minor wrote, before the behavior version commit. Starts with 8.12 → 8.11; never 8.11 → 8.10.
+_Avoid_: downgrade
+
+**Previous minor**:
+The minor right before the current one (on 8.12: 8.11). The cross-version test reads with the previous minor's released `zeebe-db` and its RocksDB binding; skips (two minors back) are not covered yet.
+
+**Column family (Zeebe)**:
+A logical column family (`ZbColumnFamilies`): an 8-byte key prefix inside RocksDB's single default column family. Not a RocksDB column family.
+_Avoid_: using "column family" for RocksDB's own column families without saying so
+
+**Binding**:
+The RocksJava (`rocksdbjni`) version a release ships, with its bundled native RocksDB. Its Java defaults can differ from RocksDB's C++ defaults.
