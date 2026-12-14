@@ -191,3 +191,5 @@ cask "memoryanalyzer"
 tap "my-monkeys/tap"
 # macOS dictation with local Whisper/Parakeet transcription
 cask "my-monkeys/tap/openmonkeywhisper"
+# Your feedback loop with the agent: review plans and code locally
+brew "crit"
