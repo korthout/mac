@@ -11,6 +11,8 @@ Ask the questions one at a time, waiting for feedback on each question before co
 
 If a question can be answered by exploring the codebase, explore the codebase instead.
 
+If a choice has no negative impact, it is the obvious choice: make it yourself instead of asking, and list every such decision at the end of the interview. Only ask about choices with a real trade-off.
+
 </what-to-do>
 
 <supporting-info>
