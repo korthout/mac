@@ -22,6 +22,8 @@ Files:
 
 ## Process
 
+**Temporary:** read `no-geekbot.md` first and follow it.
+
 ### 0. Resume or start
 
 If `drafts/<today>.md` exists and `history/<today>.md` doesn't, a previous run was interrupted. Read the Geekbot DM first and skip any reply already posted today. Then show the draft again (step 6) without re-gathering.
