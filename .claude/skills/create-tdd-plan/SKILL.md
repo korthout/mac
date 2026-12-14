@@ -1,6 +1,6 @@
 ---
 name: create-tdd-plan
-description: Plan a GitHub issue's TDD test coverage and workflow through a grill-me interview.
+description: Plan a GitHub issue's TDD test coverage and workflow through a grill-me-with-docs interview.
 disable-model-invocation: true
 ---
 
@@ -63,13 +63,13 @@ parallel one.
    already exists in the codebase relevant to this issue — existing fields, test infra, prior art,
    naming/legacy issues worth a good-scout fix, and the vocabulary the area already uses (see
    "Vocabulary").
-3. Invoke the `grill-me` skill to interview the user through the **interview-driven sections** in
+3. Invoke the `grill-me-with-docs` skill to interview the user through the **interview-driven sections** in
    the template below. Pass it this framing as its argument: "Plan the test coverage and TDD
    workflow for [issue reference]. Fixed constraints: the plan must not name production classes or
    methods to change — only the behavior/spec and the tests that cover it. Resolve, in order:
    Grounding, whether Grounding pre-fixed the design's final shape and if so which of (a)/(b)
    applies (see "Grounding" below), Out of scope, Test locations, Test List, whether this needs
-   multiple PRs (and if so how they split), and the AC-to-coverage mapping."
+   multiple PRs (and if so how they split), and the AC-to-coverage mapping. Ask questions in chat, one at a time, not with the AskUserQuestion tool."
 4. Once every section is resolved (completion rule above), write the plan to
    `plan-<issue-number>-<slug>.md` at the **repo root** — not a scratchpad. It needs to survive
    across sessions and show up in `git status` for standalone review. Use the template below.
@@ -79,7 +79,7 @@ parallel one.
 ## Plan template
 
 Fixed boilerplate sections below are copied as-is. Interview-driven sections carry a `[placeholder]`
-describing exactly what content goes there and where — resolve those through the grill-me interview,
+describing exactly what content goes there and where — resolve those through the grill-me-with-docs interview,
 not by guessing.
 
 ````markdown
