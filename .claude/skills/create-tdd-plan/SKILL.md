@@ -15,8 +15,10 @@ A GitHub issue reference (URL or `#<number>`) is mandatory. If none was given, a
 — do not fall back to an ad hoc description.
 
 Fetch the issue fully (`gh issue view <number> --json title,body,url,comments`) before doing anything
-else; treat its body and comments as the source of the acceptance criteria this plan will map tests
-against.
+else; treat its body and comments as the starting point for the acceptance criteria this plan will
+map tests against. The issue records what we thought we needed when it was written: plan what is
+needed now. "The issue asks for it" is not an argument for a test or a scope choice; argue from the
+goal, and rewrite the ACs when the interview changes the understanding.
 
 ## Orchestrator discipline
 
