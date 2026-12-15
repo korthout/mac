@@ -17,7 +17,7 @@ If there's no such prompt, keep going with the changes below.
 
 - **Step 0 (resume):** to see what is already posted today, read Nico's messages in `<team-channel>` and in today's Geekbot check-in thread there, not the Geekbot DM.
 - **Step 2 (gather):** Nico's own stand-up posts in `<team-channel>` are not activity. Drop them like Geekbot messages.
-- **Step 3 (draft):** write one message with three parts, each led by a bold label on its own line: `*Yesterday*`, `*Today*`, `*Blockers or risks*`. Keep each part's text as the rubric says. Put `\n\n\n` between the parts. Blockers stays in the message, as `None` when there are none.
+- **Step 3 (draft):** write one message with three parts, each led by a bold label on its own line: `**Yesterday**`, `**Today**`, `**Blockers or risks**` (the Slack tool takes standard markdown, where single `*` is italic). Keep each part's text as the rubric says. Put `\n\n\n` between the parts. Blockers stays in the message, as `None` when there are none.
 - **Step 6 (review):** show the single message as it will be posted, not three labeled replies.
 - **Step 7 (post):** replace the whole step with this:
   1. In `<team-channel>`, find today's Geekbot "Daily check-in" thread (the one that collects the reports). Check that Nico hasn't posted his update there or in the channel today.
